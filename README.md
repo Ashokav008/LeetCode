@@ -8,6 +8,7 @@
 | ------- |
 | [0041-first-missing-positive](https://github.com/Ashokav008/LeetCode/tree/master/0041-first-missing-positive) |
 | [0064-minimum-path-sum](https://github.com/Ashokav008/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0229-majority-element-ii](https://github.com/Ashokav008/LeetCode/tree/master/0229-majority-element-ii) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Ashokav008/LeetCode/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/Ashokav008/LeetCode/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/Ashokav008/LeetCode/tree/master/1848-minimum-distance-to-the-target-element) |
@@ -20,6 +21,7 @@
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/Ashokav008/LeetCode/tree/master/0041-first-missing-positive) |
+| [0229-majority-element-ii](https://github.com/Ashokav008/LeetCode/tree/master/0229-majority-element-ii) |
 | [3488-closest-equal-element-queries](https://github.com/Ashokav008/LeetCode/tree/master/3488-closest-equal-element-queries) |
 ## String
 |  |
@@ -87,4 +89,16 @@
 | ------- |
 | [0064-minimum-path-sum](https://github.com/Ashokav008/LeetCode/tree/master/0064-minimum-path-sum) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Ashokav008/LeetCode/tree/master/1559-detect-cycles-in-2d-grid) |
+## Sorting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Ashokav008/LeetCode/tree/master/0229-majority-element-ii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Ashokav008/LeetCode/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Ashokav008/LeetCode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
